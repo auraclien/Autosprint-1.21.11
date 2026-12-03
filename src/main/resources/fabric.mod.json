@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "autosprint",
+  "version": "${version}",
+  "name": "AutoSprint",
+  "description": "Client-side automatic sprint.",
+  "authors": ["FoldCraft"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.foldcraft.autosprint.AutoSprintMod"],
+    "client": ["com.foldcraft.autosprint.AutoSprintClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

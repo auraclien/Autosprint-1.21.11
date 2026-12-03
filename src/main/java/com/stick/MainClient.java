@@ -9,13 +9,12 @@ public class MainClient implements ClientModInitializer {
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (client.player == null) return;
             
-            // Mojang mappings: xo, yo, zo вместо getX, getY, getZ
-            // prevX, prevY, prevZ называются xo, yo, zo в старых, а тут getX() работает так же
-            double dx = client.player.getX() - client.player.xo;
-            double dz = client.player.getZ() - client.player.zo;
+            // Yarn-код: getX(), getZ(), isSneaking()
+            double dx = client.player.getX() - client.player.prevX;
+            double dz = client.player.getZ() - client.player.prevZ;
             boolean isMoving = (dx * dx + dz * dz) > 0.001;
             
-            if (isMoving && !client.player.isShiftKeyDown() && !client.player.isUsingItem()) {
+            if (isMoving && !client.player.isSneaking() && !client.player.isUsingItem()) {
                 client.player.setSprinting(true);
             }
         });

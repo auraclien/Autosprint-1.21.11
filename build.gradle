@@ -4,7 +4,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'net.fabricmc:fabric-loom:1.9.4' // <--- ИЗМЕНИЛИ ЗДЕСЬ
+        classpath 'net.fabricmc:fabric-loom:1.9-SNAPSHOT' // <--- ВОТ ТУТ ИЗМЕНЕНИЕ
     }
 }
 
